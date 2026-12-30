@@ -2,6 +2,8 @@
 
 # Boards
 
+**Alpha:** it's early, so expect rough edges.
+
 Every [Whiteboard](https://github.com/zacfink/whiteboard) your AI ever drew you, sorted by subject, with your scribbles still on it.
 
 Search for one, look at it live, or pop it back out into its own window.
