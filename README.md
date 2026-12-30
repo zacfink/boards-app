@@ -2,7 +2,7 @@
 
 # Boards
 
-**Alpha:** it's early, so expect rough edges.
+**Beta:** most features are in. If you find a bug, open an issue.
 
 Every [Whiteboard](https://github.com/zacfink/whiteboard) your AI ever drew you, sorted by subject, with your scribbles still on it.
 
