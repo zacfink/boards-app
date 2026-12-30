@@ -8,6 +8,8 @@ Every [Whiteboard](https://github.com/zacfink/whiteboard) your AI ever drew you,
 
 Search for one, look at it live, or pop it back out into its own window.
 
-```sh
-./build.sh    # makes ~/Applications/Boards.app
-```
+**[Download for Mac](https://github.com/zacfink/apps/releases/latest/download/Boards.zip)** (Apple silicon or Intel, macOS 14 or later)
+
+Drag it to Applications and open it. The first time, macOS blocks it: go to **System Settings › Privacy & Security** and press **Open Anyway**.
+
+Or build it yourself with `./build.sh`.
